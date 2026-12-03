@@ -23,19 +23,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-people",
-          title: "people",
-          description: "members of the lab or group",
+        },{id: "nav-lab-and-students",
+          title: "Lab and Students",
+          description: "Research group at Grand Valley State University",
           section: "Navigation",
           handler: () => {
             window.location.href = "/people/";
-          },
-        },{id: "nav-student-research",
-          title: "Student Research",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/students/";
           },
         },{id: "post-a-post-with-plotly-js",
         

@@ -1,0 +1,309 @@
+/* ==========================================
+   Custom academic website styling
+   ========================================== */
+
+/* 1. Color palette — Light mode */
+
+:root {
+  --global-theme-color: #00549e;
+  --global-hover-color: #003b73;
+  --global-text-color: #334155;
+  --global-text-color-light: #64748b;
+  --global-divider-color: #e2e8f0;
+  --global-card-bg-color: #f7f9fc;
+
+  --custom-heading-color: #172b42;
+}
+
+/* Dark mode */
+
+html[data-theme="dark"] {
+  --global-theme-color: #80bfff;
+  --global-hover-color: #a8d3ff;
+  --global-hover-text-color: #172b42;
+  --global-text-color: #e2e8f0;
+  --global-text-color-light: #a0aec0;
+  --global-card-bg-color: #252a33;
+  --global-divider-color: #3b4554;
+
+  --custom-heading-color: #f1f5f9;
+}
+
+/* 2. Typography */
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--custom-heading-color);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.post-title {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.post-header {
+  margin-bottom: 2rem;
+}
+
+.post-description,
+.post-header .desc {
+  color: var(--global-text-color-light);
+}
+
+article h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+article p {
+  margin-bottom: 1rem;
+}
+
+/* 3. Navigation bar */
+
+#navbar {
+  opacity: 1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+#navbar .navbar-brand.title {
+  font-size: 1.25rem;
+  font-weight: 700 !important;
+}
+
+#navbar .navbar-nav .nav-link {
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+#navbar .navbar-nav .nav-item.active > .nav-link {
+  color: var(--global-theme-color);
+  font-weight: 700;
+}
+
+@media (min-width: 576px) {
+  #navbar .navbar-nav .nav-item.active > .nav-link {
+    box-shadow: inset 0 -2px 0 var(--global-theme-color);
+  }
+}
+
+/* 4. Homepage profile */
+
+.profile img:not(.rounded-circle) {
+  border-radius: 10px !important;
+}
+
+.profile .more-info {
+  font-family: inherit;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+/* 5. Publications */
+
+.publications ol.bibliography > li {
+  padding: 18px;
+  margin-bottom: 18px;
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+}
+
+.publications ol.bibliography li .title {
+  color: var(--custom-heading-color);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.publications h2.bibliography {
+  color: var(--global-text-color-light);
+}
+
+.publications ol.bibliography li .links a.btn {
+  border-radius: 5px;
+  font-size: 0.75rem;
+}
+
+/* 6. Lab and Students */
+
+.lab-page .lab-photo,
+.lab-page .lab-banner {
+  border-radius: 10px;
+}
+
+.lab-page .lab-section-title {
+  color: var(--custom-heading-color);
+  font-weight: 600;
+}
+
+/* 7. Footer */
+
+footer.fixed-bottom,
+footer.sticky-bottom {
+  background-color: var(--global-card-bg-color);
+  border-top: 1px solid var(--global-divider-color);
+}
+
+footer.fixed-bottom .container,
+footer.sticky-bottom .container {
+  color: var(--global-text-color-light);
+}
+
+footer.fixed-bottom a,
+footer.sticky-bottom a {
+  color: var(--global-theme-color);
+}
+
+/* 8. Accessibility */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 3px;
+}
+
+/* 9. Mobile responsiveness */
+
+@media (max-width: 575px) {
+  .post-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .profile.float-right,
+  .profile.float-left {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .publications ol.bibliography > li {
+    padding: 12px;
+  }
+}
+/* Larger website titles */
+
+#navbar .navbar-brand.title {
+  font-size: 1.6rem;
+  font-weight: 700 !important;
+}
+
+.post-title {
+  font-size: clamp(2.2rem, 5vw, 3rem);
+  font-weight: 700;
+}
+
+article h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+/* Modern news section */
+
+.news {
+  margin-top: 20px;
+  margin-bottom: 35px;
+}
+
+.news table {
+  border-collapse: separate;
+  border-spacing: 0 12px;
+}
+
+.news table tr {
+  background-color: var(--global-card-bg-color);
+}
+
+.news table th {
+  color: var(--global-theme-color);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 18px;
+  border-left: 4px solid var(--global-theme-color);
+  border-radius: 8px 0 0 8px;
+  white-space: nowrap;
+  vertical-align: top;
+}
+
+.news table td {
+  padding: 18px;
+  border-radius: 0 8px 8px 0;
+  line-height: 1.7;
+}
+
+.news a {
+  font-weight: 500;
+}
+
+@media (max-width: 576px) {
+  .news table tr {
+    display: block;
+    border-left: 4px solid var(--global-theme-color);
+    border-radius: 8px;
+    margin-bottom: 12px;
+  }
+
+  .news table th,
+  .news table td {
+    display: block;
+    width: 100% !important;
+    border: none;
+  }
+
+  .news table th {
+    padding-bottom: 0;
+  }
+}
+/* Publication preview placeholders */
+
+.publication-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  color: var(--global-text-color-light);
+}
+
+.publication-placeholder i {
+  font-size: 2.2rem;
+  opacity: 0.6;
+}
+
+.publication-placeholder span {
+  font-size: 0.75rem;
+  color: var(--global-text-color-light);
+}
+
+.publications .preview {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+@media (max-width: 576px) {
+  .publication-placeholder,
+  .publications .preview {
+    max-width: 180px;
+    margin-bottom: 15px;
+  }
+}

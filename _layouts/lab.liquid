@@ -1,0 +1,106 @@
+---
+layout: page
+---
+
+<div class="lab-page">
+
+  <!-- Introduction -->
+  {{ content }}
+
+  <!-- Group photograph -->
+  {% if page.group_photo and page.group_photo != empty %}
+    <img
+      class="lab-banner"
+      src="{{ page.group_photo | relative_url }}"
+      alt="Research lab group photograph"
+    >
+  {% else %}
+    <div class="lab-banner lab-placeholder">
+      <i class="fa-solid fa-users fa-3x"></i>
+      <span>Lab group photograph</span>
+    </div>
+  {% endif %}
+
+  <!-- Researcher and alumni sections -->
+  {% for section in page.sections %}
+
+    <section>
+
+      <h2 class="lab-section-title">
+        {{ section.title }}
+      </h2>
+
+      <div class="lab-{{ section.display | default: 'grid' }}">
+
+        {% for member in section.members %}
+
+          <div class="lab-member">
+
+            <!-- Profile photograph -->
+            {% unless section.display == 'text' %}
+
+              {% if member.image and member.image != empty %}
+                <img
+                  class="lab-photo"
+                  src="{{ member.image | relative_url }}"
+                  alt="{{ member.name | escape }}"
+                  loading="lazy"
+                >
+              {% else %}
+                <div class="lab-photo lab-placeholder"
+                     aria-hidden="true">
+                  <i class="fa-solid fa-user fa-2x"></i>
+                </div>
+              {% endif %}
+
+            {% endunless %}
+
+            <!-- Student information -->
+            <div class="lab-member-info">
+
+              <h3>{{ member.name | escape }}</h3>
+
+              {% if member.period and member.period != empty %}
+                <p>{{ member.period }}</p>
+              {% endif %}
+
+              {% if member.research and member.research != empty %}
+                <p>{{ member.research }}</p>
+              {% endif %}
+
+              {% if member.position and member.position != empty %}
+                <p>{{ member.position }}</p>
+              {% endif %}
+
+              <!-- Professional links -->
+              <div class="lab-links">
+
+                {% if member.website and member.website != empty %}
+                  <a href="{{ member.website }}">
+                    <i class="fa-solid fa-globe"></i>
+                    Website
+                  </a>
+                {% endif %}
+
+                {% if member.linkedin and member.linkedin != empty %}
+                  <a href="{{ member.linkedin }}">
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn
+                  </a>
+                {% endif %}
+
+              </div>
+
+            </div>
+
+          </div>
+
+        {% endfor %}
+
+      </div>
+
+    </section>
+
+  {% endfor %}
+
+</div>

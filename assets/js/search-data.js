@@ -17,18 +17,32 @@ ninja.data = [{
             window.location.href = "/publications/";
           },
         },{id: "nav-teaching",
-          title: "teaching",
+          title: "Teaching",
           description: "Course materials, schedules, and resources for classes taught.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-lab-and-students",
-          title: "Lab and Students",
-          description: "Research group at Grand Valley State University",
+        },{id: "dropdown-funded-research-projects",
+              title: "Funded Research Projects",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/funded-projects/";
+              },
+            },{id: "dropdown-research-group",
+              title: "Research Group",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/students/";
+              },
+            },{id: "nav-gallery",
+          title: "Gallery",
+          description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/people/";
+            window.location.href = "/gallery/";
           },
         },{id: "post-a-post-with-plotly-js",
         

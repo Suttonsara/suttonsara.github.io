@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎤 Dr. Sutton served as a reviewer for the ACM SIGCITE Conference, reviewing four research papers and three lightning-talk submissions. 
+🎤 Dr. Sutton is invited to serve as a Technical Program Committee Member for ACM SIGCITE 2025, contributing to the conference's peer-review process. 

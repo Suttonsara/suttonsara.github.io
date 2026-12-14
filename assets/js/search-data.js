@@ -413,7 +413,7 @@ ninja.data = [{
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
             },},{id: "news-dr-sutton-was-awarded-a-research-grant-from-nasa-to-research-cybersecurity-threats-towards-drone-operations-read-more-here",
-          title: 'Dr. Sutton was awarded a research grant from NASA to research cybersecurity threats...',
+          title: '💰 Dr. Sutton was awarded a research grant from NASA to research cybersecurity...',
           description: "",
           section: "News",},{id: "projects-vnf-resource-allocation-with-proactive-detection-technique",
           title: 'VNF Resource Allocation with Proactive Detection Technique',

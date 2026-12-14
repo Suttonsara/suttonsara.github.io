@@ -1,35 +1,30 @@
 ---
 layout: page
-title: Student Research
+title: Research Group
 permalink: /students/
 nav: false
 nav_order: 7
 ---
 
-Here is a list of all the students who I have supervised or mentored.
+Here is a list of all the students I have supervised or mentored.
 
-<!-- Add your content below -->
-<!-- **Current Undergraduate Researchers** -->
+## Current Graduate Researchers
 
-**Current Graduate Researchers**
+- Trevor Ouma, 2025 – present
 
-- Trevor Ouma, 2025 - present
-
-**Graduated undergraduate Students**
+## Graduated Undergraduate Students
 
 - James Baumhardt, 2025
 - Alexander Hines, 2025
 - Drew Adkins, 2025
 - Xander Hall, 2025
 
-  **Graduated Masters (Thesis) Students**
+## Graduated Master's (Thesis) Students
 
 - Mohammad Shafqul Islam, 2025
 
-**Graduated Masters (Project) Students**
+## Graduated Master's (Project) Students
 
 - Emmanuel Chirchir, 2025
 - Nicholas Sharland, 2024
 - Jannatul Supi Jenifa, 2023
-
-<!-- **Graduated Doctoral Students** -->

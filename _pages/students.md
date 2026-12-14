@@ -6,14 +6,18 @@ nav: false
 nav_order: 7
 ---
 
-Here is a list of all the students I have supervised or mentored.
+Here is a list of the students I have supervised or mentored.
 
-## Current Graduate Researchers
+## Lab Researchers
+- (G) Mirihen Ataoui, 2026 - Current
+- (G) Ali Younes, 2026 - Current
+- (G) Trevor Ouma, 2025 – 2026
 
-- Trevor Ouma, 2025 – present
+## Graduated Undergraduate Lab Researchers
 
-## Graduated Undergraduate Students
-
+- Drake Setera, 2026
+- Todd Parcheta, 2026
+- Brendan Lewis, 2026
 - James Baumhardt, 2025
 - Alexander Hines, 2025
 - Drew Adkins, 2025

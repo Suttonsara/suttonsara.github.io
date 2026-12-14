@@ -6,7 +6,7 @@ nav: false
 nav_order: 7
 ---
 
-Here is a list of all the students I have supervised or mentored.
+Here is a list of the students I have supervised or mentored.
 
 ## Lab Researchers
 - (G) Mirihen Ataoui, 2026 - Current

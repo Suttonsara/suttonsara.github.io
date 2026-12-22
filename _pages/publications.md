@@ -18,7 +18,13 @@ Selected key publications are highlighted below. Click the link below to view my
 
 
 {% include bib_search.liquid %}
-
+<style>
+  .publications h2.bibliography {
+    text-align: left;
+    color: var(--global-text-color);
+    font-weight: 600;
+  }
+</style>
 <div class="publications">
 
 {% bibliography %}
